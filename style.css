@@ -1,0 +1,36 @@
+/* style.css */
+.stApp {
+    background: linear-gradient(175deg, #fefefe, #000000);
+}
+
+h1, h2, h3 {
+    color: #1b002b !important;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Deixando os cartões de métricas bonitos */
+[data-testid="stSidebarContent"] {
+    background-color: #4a5255;
+    padding: 15px;
+    border-radius: 10px;
+    border-left: 5px solid #000000;
+    box-shadow: 2px 2px 10px rgba(8, 57, 255, 0.5);
+}
+
+/* Esconde os botões de incremento e decremento específicos do Number Input */
+[data-testid="stNumberInputStepDown"], 
+[data-testid="stNumberInputStepUp"] {
+    display: none !important;
+}
+
+/* Ajusta a margem do campo de texto para ele não ficar deslocado para a esquerda */
+[data-testid="stNumberInputContainer"] input {
+    padding-left: 10px !important;
+    padding-right: 10px !important;
+    text-align: center !important;
+}
+
+/* Remove bordas extras que podem sobrar onde os botões ficavam */
+[data-testid="stNumberInputContainer"] div {
+    border: none !important;
+}
