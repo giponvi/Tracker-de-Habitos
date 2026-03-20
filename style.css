@@ -10,7 +10,7 @@ h1, h2, h3 {
 
 /* Deixando os cartões de métricas bonitos */
 [data-testid="stSidebarContent"] {
-    background-color: #4a5255;
+    background-color: #4a5254;
     padding: 15px;
     border-radius: 10px;
     border-left: 5px solid #000000;
